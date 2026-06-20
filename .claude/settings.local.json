@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(Start-Sleep -Seconds 4)",
+      "Bash(Get-Content \"C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\f--DrFaryalWebsite\\\\b729cdfd-7653-4a29-bbb5-1768e007221e\\\\tasks\\\\b41bm7yk8.output\" -Tail 20)",
+      "Bash(npx vite *)",
+      "Bash(node node_modules/vite/bin/vite.js --port 5173 --open)",
+      "Bash(ping -n 4 127.0.0.1)",
+      "PowerShell(Get-Command npm, node)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(Invoke-WebRequest -Uri \"http://localhost:5173\" -UseBasicParsing -TimeoutSec 5)",
+      "Bash(pnpm dev *)",
+      "PowerShell(vercel --version)",
+      "PowerShell(npm install -g vercel)",
+      "Bash(pnpm build *)",
+      "Bash(node -e ' *)",
+      "Bash(python3 -c ' *)",
+      "Bash(powershell -Command 'Add-Type -AssemblyName System.Drawing; $img = [System.Drawing.Image]::FromFile\\('\\\\''F:\\\\DrFaryalWebsite\\\\src\\\\imports\\\\logo.png'\\\\''\\); Write-Host '\\\\''Width:'\\\\'' $img.Width '\\\\''Height:'\\\\'' $img.Height; $img.Dispose\\(\\)')"
+    ]
+  }
+}
